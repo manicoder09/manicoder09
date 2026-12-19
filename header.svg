@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Mani — software, AI and creative development">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b13"/><stop offset="1" stop-color="#111b30"/></linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#78eaff"/><stop offset=".55" stop-color="#a18cff"/><stop offset="1" stop-color="#c2f59b"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#6d79ff" stop-opacity=".3"/><stop offset="1" stop-color="#6d79ff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9db8ec" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/><rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <circle cx="1020" cy="110" r="260" fill="url(#light)"/>
+  <g fill="none" stroke="#94b0e8" stroke-opacity=".22"><ellipse cx="1000" cy="150" rx="200" ry="95" transform="rotate(-28 1000 150)"/><ellipse cx="1000" cy="150" rx="155" ry="72" transform="rotate(32 1000 150)" stroke-dasharray="4 8"/></g>
+  <circle cx="852" cy="72" r="5" fill="#78eaff"/><circle cx="1150" cy="205" r="4" fill="#a18cff"/>
+  <text x="76" y="151" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="-5">MANI</text>
+  <text x="82" y="195" fill="url(#neon)" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4">SOFTWARE · AI · CREATIVE DEVELOPMENT</text>
+  <text x="82" y="240" fill="#9aa7bd" font-family="monospace" font-size="14">@manicoder09  /  manimh.gt.tc</text>
+  <rect x="74" y="62" width="4" height="188" rx="2" fill="url(#neon)"/>
+</svg>
