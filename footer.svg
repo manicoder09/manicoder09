@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Curiosity, experiments, useful software"><style>
-.bg{fill:#F1F5F3}.bg2{stop-color:#E1ECE8}.bg1{stop-color:#F6F9F8}.sf{fill:#FFFFFF}.ln{stroke:#D3DDD9}.ink{fill:#0D1B1A}.mu{fill:#52635F}
-.j{stroke:#0A7C69}.jf{fill:#0A7C69}.g{stroke:#B7791F}.gf{fill:#B7791F}.s1{stop-color:#0A7C69}.s2{stop-color:#B7791F}.chip{fill:#EAF1EE}.on{fill:#FFFFFF}
-@media (prefers-color-scheme:dark){.bg{fill:#09100F}.bg2{stop-color:#10201C}.bg1{stop-color:#0A1210}.sf{fill:#121E1B}.ln{stroke:#223430}.ink{fill:#E8F1ED}.mu{fill:#9CB0AA}.j{stroke:#43D9B6}.jf{fill:#43D9B6}.g{stroke:#F0C25A}.gf{fill:#F0C25A}.s1{stop-color:#43D9B6}.s2{stop-color:#F0C25A}.chip{fill:#1A2B27}.on{fill:#04201A}}
-</style><defs><linearGradient id="t" x1="0" x2="1"><stop class="s1"/><stop offset="1" class="s2"/></linearGradient></defs><path d="M40 .5H1160" class="ln" fill="none"/><circle cx="52" cy="52" r="5" class="jf"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle><text x="70" y="58" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18" class="mu">Curiosity  →  experiments  →  useful software.</text><text x="1160" y="59" text-anchor="end" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="url(#t)">MANI</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Keep exploring. Keep building.">
+  <defs><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8fa2ff"/><stop offset=".5" stop-color="#c0a1ff"/><stop offset="1" stop-color="#66dfc7"/></linearGradient></defs>
+  <rect x="1" y="1" width="1198" height="108" rx="18" fill="#10182b" stroke="#8998c9" stroke-opacity=".22"/>
+  <path d="M28 55H270M930 55H1172" stroke="url(#line)" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="270" cy="55" r="4" fill="#8fa2ff"/><circle cx="930" cy="55" r="4" fill="#66dfc7"/>
+  <text x="600" y="49" text-anchor="middle" fill="#f4f6ff" font-family="Arial,sans-serif" font-size="22" font-weight="700">KEEP EXPLORING. KEEP BUILDING.</text>
+  <text x="600" y="75" text-anchor="middle" fill="#aab6d0" font-family="monospace" font-size="12" letter-spacing="2">MANI  /  SOFTWARE &amp; AI</text>
+</svg>

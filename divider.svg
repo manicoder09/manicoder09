@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label=""><style>
-.bg{fill:#F1F5F3}.bg2{stop-color:#E1ECE8}.bg1{stop-color:#F6F9F8}.sf{fill:#FFFFFF}.ln{stroke:#D3DDD9}.ink{fill:#0D1B1A}.mu{fill:#52635F}
-.j{stroke:#0A7C69}.jf{fill:#0A7C69}.g{stroke:#B7791F}.gf{fill:#B7791F}.s1{stop-color:#0A7C69}.s2{stop-color:#B7791F}.chip{fill:#EAF1EE}.on{fill:#FFFFFF}
-@media (prefers-color-scheme:dark){.bg{fill:#09100F}.bg2{stop-color:#10201C}.bg1{stop-color:#0A1210}.sf{fill:#121E1B}.ln{stroke:#223430}.ink{fill:#E8F1ED}.mu{fill:#9CB0AA}.j{stroke:#43D9B6}.jf{fill:#43D9B6}.g{stroke:#F0C25A}.gf{fill:#F0C25A}.s1{stop-color:#43D9B6}.s2{stop-color:#F0C25A}.chip{fill:#1A2B27}.on{fill:#04201A}}
-</style><defs><linearGradient id="t" x1="0" x2="1"><stop class="s1"/><stop offset="1" class="s2"/></linearGradient></defs><path d="M40 12H540M660 12H1160" class="ln" stroke-width="1.5" fill="none"/><circle cx="600" cy="12" r="4" fill="url(#t)"/><circle cx="582" cy="12" r="2" class="jf" fill-opacity=".6"/><circle cx="618" cy="12" r="2" class="gf" fill-opacity=".6"/></svg>
