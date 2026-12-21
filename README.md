@@ -1,71 +1,84 @@
-<p align="center">
-  <img src="./header.svg" width="100%" alt="Mani — Software, AI and Creative Development" />
-</p>
+<p align="center"><img src="./header.svg" width="100%" alt="MANI — Software, AI and desktop tools"></p>
+<p align="center"><img src="./typing.svg" width="100%" alt="I build desktop and web software · Local-first apps with Tauri and Rust · AI assistants wired to real tools via MCP · Learning by building"></p>
 
 <p align="center">
-  <strong>Independent developer · Curious by default · Building with purpose</strong>
-  <br />
-  I enjoy turning ideas into useful software, thoughtful interfaces, and AI-integrated tools.
-  <br />
-  <a href="https://manimh.gt.tc/">Website</a> ·
-  <a href="https://github.com/manicoder09">GitHub</a> ·
-  <a href="https://github.com/manicoder09/Mani-Todo">Featured project</a>
+  <a href="https://manimh.gt.tc/?lang=en"><img src="https://img.shields.io/badge/Website-0A7C69?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://manimh.gt.tc/"><img src="https://img.shields.io/badge/%D9%86%D8%B3%D8%AE%D9%87%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-0D1B1A?style=for-the-badge" alt="Persian version"></a>
+  <a href="https://github.com/manicoder09/Mani-Todo"><img src="https://img.shields.io/badge/Featured-Mani--Todo-B7791F?style=for-the-badge&logo=github&logoColor=white" alt="Featured project Mani-Todo"></a>
 </p>
 
----
+<p align="center"><img src="./divider.svg" width="100%" alt=""></p>
 
-## `01` / What I’m about
+## Hi, I’m Mani 👋
 
-I’m **Mani**. I like understanding how things work, designing a sensible solution, and then building it into something practical.
+I build desktop and web software and AI-integrated tools. I like understanding how things work, shaping a clear interface, and then shipping something people can actually use.
 
-My interests sit around **desktop software, web development, local-first applications, and AI-powered workflows**. I care about clear interfaces, reliable architecture, useful documentation, and learning by shipping real projects.
+> [!NOTE]
+> **Right now:** local-first desktop apps with **Tauri + Rust**, connecting AI assistants to real tools through **MCP**, and a DNS manager for Windows and Linux.
 
-## `02` / Featured project
+<p align="center"><img src="./divider.svg" width="100%" alt=""></p>
 
-### [Mani-Todo](https://github.com/manicoder09/Mani-Todo)
-
-A bilingual, local-first planner for Windows, paired with an MCP server that lets an AI assistant help create plans, track outcomes, and learn from workflow history.
-
-- **Desktop:** Tauri + Rust
-- **Frontend:** Vanilla JavaScript
-- **Storage:** SQLite
-- **AI integration:** Model Context Protocol (MCP)
-- **Design goals:** Offline-first, bilingual (English / Persian), and privacy-conscious
-
-> More experiments — including a DNS utility and chess-learning tools — are works in progress and are not presented as released products.
-
-## `03` / Technologies
+## Projects
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,tauri,php,js,html,css,python,react,sqlite,mysql,git,linux&perline=6" alt="Rust, Tauri, PHP, JavaScript, HTML, CSS, Python, React, SQLite, MySQL, Git and Linux" />
+  <a href="https://github.com/manicoder09/Mani-Todo"><img src="./card-todo.svg" width="32%" alt="Mani-Todo: a released bilingual, local-first planner with an MCP server"></a>
+  <img src="./card-dns.svg" width="32%" alt="Mani DNS: a desktop DNS manager, in development">
+  <img src="./card-chess.svg" width="32%" alt="Chess tool: a learning and analysis environment, exploring">
 </p>
 
-**Currently building with:** Rust · Tauri · JavaScript · PHP · SQLite · MCP
+<sub>Only Mani-Todo is a released project. The other two are personal work in progress and are shown as such.</sub>
 
-**Also exploring:** Python · AI agents · LLM integrations · automation · Linux desktop workflows
+<p align="center"><img src="./divider.svg" width="100%" alt=""></p>
 
-## `04` / GitHub activity
+## Stack
+
+<p align="center"><img src="./stack.svg" width="100%" alt="Building with now: Rust, Tauri, JavaScript, PHP, SQLite, MCP. Used before: HTML, CSS, React, Node.js, Django, MySQL, Git, OpenCode, Claude Code. Exploring: Python, AI agents, LLMs, automation, Linux."></p>
+
+<p align="center"><img src="./divider.svg" width="100%" alt=""></p>
+
+## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=manicoder09&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="Mani's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manicoder09&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=manicoder09&show_icons=true&hide_border=true&bg_color=09100F&title_color=43D9B6&icon_color=F0C25A&text_color=E8F1ED&include_all_commits=true">
+    <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=manicoder09&show_icons=true&hide_border=true&bg_color=F1F5F3&title_color=0A7C69&icon_color=B7791F&text_color=0D1B1A&include_all_commits=true">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=manicoder09&layout=compact&hide_border=true&langs_count=6&bg_color=09100F&title_color=43D9B6&text_color=E8F1ED">
+    <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manicoder09&layout=compact&hide_border=true&langs_count=6&bg_color=F1F5F3&title_color=0A7C69&text_color=0D1B1A">
+  </picture>
 </p>
 
+<p align="center"><img alt="Contribution graph" src="https://ghchart.rshah.org/0A7C69/manicoder09"></p>
+
+<!-- Optional snake: after the "Generate contribution snake" workflow has run once, remove this comment markers.
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=manicoder09&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manicoder09/manicoder09/output/github-snake-dark.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/manicoder09/manicoder09/output/github-snake.svg">
+  </picture>
 </p>
+-->
 
-## `05` / Find me
+<p align="center"><img src="./divider.svg" width="100%" alt=""></p>
 
-<p align="center">
-  <a href="https://github.com/manicoder09"><img src="https://img.shields.io/badge/GitHub-101827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://manimh.gt.tc/"><img src="https://img.shields.io/badge/Website-101827?style=for-the-badge&logo=googlechrome&logoColor=78eaff" alt="Website" /></a>
-</p>
+<details>
+<summary><b>نسخه فارسی</b></summary>
 
-<p align="center">
-  <sub>Curiosity → experiments → useful software.</sub>
-</p>
+<div dir="rtl">
 
-<p align="center">
-  <img src="./footer.svg" width="100%" alt="Keep building. Keep exploring." />
-</p>
+### سلام، من مانی هستم
+
+نرم‌افزار دسکتاپ و وب و ابزارهای مبتنی بر هوش مصنوعی می‌سازم. دوست دارم بفهمم چیزها چطور کار می‌کنند، رابطی روشن بسازم و بعد چیزی منتشر کنم که واقعاً به کار برسد.
+
+- **اکنون:** برنامه‌های دسکتاپ آفلاین‌محور با Tauri و Rust، اتصال دستیارهای هوش مصنوعی به ابزارهای واقعی از راه MCP، و یک مدیر DNS برای Windows و Linux.
+- **Mani-Todo:** برنامه‌ریز دوزبانه برای ویندوز با یک سرور MCP؛ تنها پروژه منتشرشده.
+- **Mani DNS و ابزار شطرنج:** کار شخصی در حال توسعه، نه محصول منتشرشده.
+
+وب‌سایت: [manimh.gt.tc](https://manimh.gt.tc/)
+
+</div>
+
+</details>
+
+<p align="center"><img src="./footer.svg" width="100%" alt="Curiosity, experiments, useful software"></p>

@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#78eaff"/><stop offset=".5" stop-color="#a18cff"/><stop offset="1" stop-color="#c2f59b"/></linearGradient></defs>
-  <path d="M0 5H1200" stroke="#8799b8" stroke-opacity=".25"/>
-  <circle cx="35" cy="53" r="4" fill="#78eaff"/><text x="53" y="58" fill="#8d9ab1" font-family="monospace" font-size="13" letter-spacing="2">KEEP BUILDING. KEEP EXPLORING.</text>
-  <text x="1165" y="59" text-anchor="end" fill="url(#g)" font-family="Arial,sans-serif" font-size="17" font-weight="700">M.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Curiosity, experiments, useful software"><style>
+.bg{fill:#F1F5F3}.bg2{stop-color:#E1ECE8}.bg1{stop-color:#F6F9F8}.sf{fill:#FFFFFF}.ln{stroke:#D3DDD9}.ink{fill:#0D1B1A}.mu{fill:#52635F}
+.j{stroke:#0A7C69}.jf{fill:#0A7C69}.g{stroke:#B7791F}.gf{fill:#B7791F}.s1{stop-color:#0A7C69}.s2{stop-color:#B7791F}.chip{fill:#EAF1EE}.on{fill:#FFFFFF}
+@media (prefers-color-scheme:dark){.bg{fill:#09100F}.bg2{stop-color:#10201C}.bg1{stop-color:#0A1210}.sf{fill:#121E1B}.ln{stroke:#223430}.ink{fill:#E8F1ED}.mu{fill:#9CB0AA}.j{stroke:#43D9B6}.jf{fill:#43D9B6}.g{stroke:#F0C25A}.gf{fill:#F0C25A}.s1{stop-color:#43D9B6}.s2{stop-color:#F0C25A}.chip{fill:#1A2B27}.on{fill:#04201A}}
+</style><defs><linearGradient id="t" x1="0" x2="1"><stop class="s1"/><stop offset="1" class="s2"/></linearGradient></defs><path d="M40 .5H1160" class="ln" fill="none"/><circle cx="52" cy="52" r="5" class="jf"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle><text x="70" y="58" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18" class="mu">Curiosity  →  experiments  →  useful software.</text><text x="1160" y="59" text-anchor="end" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="url(#t)">MANI</text></svg>
