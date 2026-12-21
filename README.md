@@ -17,19 +17,13 @@
 
 ---
 
-## `whoami` · A little about me
+## `Who am i` · A little about me
 
 Hi, I'm **Mani** — an independent developer who enjoys understanding how things work and turning that curiosity into useful projects. I like the complete journey: exploring a problem, shaping the experience, choosing a sensible technical approach, building it, and improving the details.
 
 My current interests include desktop and web applications, local-first software, AI integrations through MCP, automation, and open-source development. I value practical features, maintainable code, clear documentation, and honest engineering over inflated claims.
 
-<details>
-  <summary><b>نسخهٔ فارسی</b></summary>
-  <br />
-  من مانی هستم؛ به شناخت سازوکار فناوری‌ها و تبدیل ایده‌ها به نرم‌افزارهای کاربردی علاقه دارم. از بررسی مسئله و طراحی تجربهٔ کاربری تا انتخاب راهکار فنی، پیاده‌سازی و بهترکردن جزئیات محصول، از تمام مسیر ساختن لذت می‌برم.
-  <br /><br />
-  علاقه‌های فعلی من بیشتر شامل برنامه‌های دسکتاپ و وب، نرم‌افزارهای محلی‌محور، یکپارچه‌سازی هوش مصنوعی از طریق MCP، خودکارسازی و توسعهٔ متن‌باز است. کاربردی‌بودن، کد قابل‌نگهداری، مستندات روشن و مهندسی صادقانه برایم اهمیت دارند.
-</details>
+
 
 ## `featured` · Selected projects
 
