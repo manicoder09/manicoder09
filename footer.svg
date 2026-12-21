@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Keep exploring. Keep building.">
-  <defs><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8fa2ff"/><stop offset=".5" stop-color="#c0a1ff"/><stop offset="1" stop-color="#66dfc7"/></linearGradient></defs>
-  <rect x="1" y="1" width="1198" height="108" rx="18" fill="#10182b" stroke="#8998c9" stroke-opacity=".22"/>
-  <path d="M28 55H270M930 55H1172" stroke="url(#line)" stroke-opacity=".55" stroke-width="2"/>
-  <circle cx="270" cy="55" r="4" fill="#8fa2ff"/><circle cx="930" cy="55" r="4" fill="#66dfc7"/>
-  <text x="600" y="49" text-anchor="middle" fill="#f4f6ff" font-family="Arial,sans-serif" font-size="22" font-weight="700">KEEP EXPLORING. KEEP BUILDING.</text>
-  <text x="600" y="75" text-anchor="middle" fill="#aab6d0" font-family="monospace" font-size="12" letter-spacing="2">MANI  /  SOFTWARE &amp; AI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="112" viewBox="0 0 1280 112" role="img" aria-labelledby="title desc">
+  <title id="title">Keep exploring. Keep building.</title>
+  <desc id="desc">A minimal matching footer banner in indigo, violet, and teal.</desc>
+  <defs><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#91a4ff"/><stop offset=".5" stop-color="#c09cff"/><stop offset="1" stop-color="#68dfc4"/></linearGradient></defs>
+  <rect x="1" y="1" width="1278" height="110" rx="20" fill="#101a30" stroke="#94a8da" stroke-opacity=".25"/>
+  <path d="M32 55H340M940 55H1248" stroke="url(#line)" stroke-width="2" stroke-opacity=".65"/>
+  <circle cx="340" cy="55" r="4" fill="#91a4ff"/><circle cx="940" cy="55" r="4" fill="#68dfc4"/>
+  <text x="640" y="49" text-anchor="middle" fill="#f5f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">KEEP EXPLORING. KEEP BUILDING.</text>
+  <text x="640" y="77" text-anchor="middle" fill="#aab8d2" font-family="monospace" font-size="12" letter-spacing="2">MANI / SOFTWARE &amp; AI</text>
 </svg>
